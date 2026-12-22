@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>찍몬: 우리집 몬스터 도감</title>
+<meta name="description" content="집에 있는 물건을 찍으면 몬스터가 깨어나요.">
+<meta property="og:title" content="찍몬: 우리집 몬스터 도감">
+<meta property="og:description" content="집에 있는 물건을 찍으면 몬스터가 깨어나요.">
+<meta property="og:image" content="https://mrbyun-bot.github.io/jjikmon/icon.png">
+<meta property="og:url" content="https://mrbyun-bot.github.io/jjikmon/">
+<link rel="icon" href="icon.webp">
+<script>
+/* 휴대폰 종류를 보고 스토어로 보낸다. 안드로이드가 출시되면 PLAY 에 플레이스토어 주소만 넣으면 된다.
+   (https://play.google.com/store/apps/details?id=com.mrbyun.monstuff) */
+var IOS='https://apps.apple.com/kr/app/id6845977043',PLAY='';
+var ua=navigator.userAgent,isA=/Android/i.test(ua),isI=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+if(isI)location.replace(IOS);else if(isA&&PLAY)location.replace(PLAY);
+</script>
+<style>
+body{margin:0;background:#fff;color:#191B22;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:420px;padding:48px 24px}
+img{width:88px;height:88px;border-radius:20px;display:block}
+h1{font-size:28px;line-height:1.35;margin:20px 0 8px}
+p{margin:0 0 20px;color:#4B5162}
+a{display:inline-block;background:#191B22;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:12px;margin:0 8px 16px 0}
+a:focus-visible{outline:3px solid #2F63D6;outline-offset:3px}
+[hidden]{display:none}
+</style></head>
+<body><main>
+<img src="icon.webp" alt="찍몬 아이콘">
+<h1>집에 있는 물건을 찍으면 몬스터가 깨어나요</h1>
+<p id="msg">아이폰에서 무료로 받을 수 있어요.</p>
+<a id="ios" href="https://apps.apple.com/kr/app/id6845977043">앱스토어에서 받기</a>
+<a id="play" hidden>플레이스토어에서 받기</a>
+<p id="soon">안드로이드는 준비 중이에요.</p>
+</main>
+<script>
+var g=function(i){return document.getElementById(i)};
+if(PLAY){g('play').href=PLAY;g('play').hidden=false;g('soon').hidden=true;g('msg').textContent='무료로 받을 수 있어요.'}
+if(isA){g('ios').hidden=true;if(!PLAY){g('msg').textContent='안드로이드는 준비 중이에요. 조금만 기다려 주세요.';g('soon').hidden=true}}
+</script>
+</body></html>
