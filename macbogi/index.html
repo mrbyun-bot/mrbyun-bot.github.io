@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아이폰으로 맥 원격 접속하는 방법 3가지와 설정 순서</title>
+<meta name="description" content="밖에서 아이폰으로 집에 있는 맥북, 아이맥, 맥미니에 접속하는 방법을 비교하고, 맥 설정 순서와 안 될 때 확인할 것을 정리했습니다.">
+<meta name="apple-itunes-app" content="app-id=6844851332">
+<link rel="canonical" href="https://mrbyun-bot.github.io/macbogi/">
+<link rel="icon" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="아이폰으로 맥 원격 접속하는 방법 3가지">
+<meta property="og:description" content="방법 비교, 맥 설정 순서, 안 될 때 확인할 것.">
+<meta property="og:image" content="https://mrbyun-bot.github.io/macbogi/keyboard.jpg">
+<meta property="og:url" content="https://mrbyun-bot.github.io/macbogi/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e7e9ec;color:#17191c;font:17px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:36px 22px 56px}
+h1{font-size:clamp(33px,7vw,54px);line-height:1.16;letter-spacing:-.035em;margin:0 0 18px}
+h2{font-size:25px;line-height:1.35;letter-spacing:-.02em;margin:58px 0 14px}
+h3{font-size:18px;margin:26px 0 4px}
+p{margin:0 0 14px}
+a{color:#1f56c4}
+a:focus-visible{outline:3px solid #2f6feb;outline-offset:3px}
+.mute{color:#5d636b;font-size:15px}
+.btn{display:inline-block;background:#2f6feb;color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:12px;margin:6px 0 10px}
+.btn:hover{background:#1f56c4}
+img{display:block;width:100%;height:auto;border-radius:18px;border:6px solid #1c1d1f;margin:22px 0 8px}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #c8cdd3}
+ol,ul{padding-left:24px}
+li{margin-bottom:9px}
+footer{border-top:1px solid #c8cdd3;margin-top:60px;padding-top:22px}
+footer a{margin-right:16px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>아이폰으로 집에 있는 맥에 접속하는 방법</h1>
+<p>밖에 나왔는데 맥에 있는 파일이 필요하거나, 돌려 둔 작업이 끝났는지 보고 싶을 때가 있습니다. 노트북 없이 아이폰만으로 볼 수 있는 방법 세 가지를 비교했습니다.</p>
+<p class="mute">이 글은 세 번째 방법인 맥보기를 만든 개발자가 썼습니다. 다른 방법이 더 나은 경우도 함께 적었습니다.</p>
+
+<h2>어떤 방법이 맞을까요</h2>
+<div class="t"><table>
+<tr><th>방법</th><th>비용</th><th>잘 맞는 경우</th></tr>
+<tr><td>VNC 앱으로 직접 접속</td><td>앱마다 다름</td><td>집 와이파이 안에서만 쓸 때. 밖에서 쓰려면 VPN 같은 설정이 따로 필요합니다.</td></tr>
+<tr><td>크롬 원격 데스크톱</td><td>무료</td><td>가끔 쓰고, 구글 계정으로 연결해도 괜찮을 때</td></tr>
+<tr><td>맥보기</td><td>1주 무료 체험 뒤 유료</td><td>한글 입력과 맥 단축키를 자주 쓰고, 회원가입 없이 쓰고 싶을 때</td></tr>
+</table></div>
+<p style="margin-top:16px">한 달에 한두 번 화면만 확인한다면 무료인 크롬 원격 데스크톱으로 충분합니다. 아이폰에서 한글을 치고 창을 옮겨 가며 실제로 일을 한다면 맥보기를 체험해 보세요.</p>
+
+<h2>맥보기로 접속하는 순서</h2>
+<img src="keyboard.jpg" width="1600" height="861" alt="아이폰 맥보기의 키보드 화면. 앱 전환, 캡처, 붙여넣기 버튼과 한글 자판이 보입니다.">
+<p class="mute">한글 자판 위에 앱 전환, 캡처, 붙여넣기 버튼이 있습니다.</p>
+<ol>
+<li>아이폰에서 맥보기를 받습니다. 앱스토어 이름은 Symm for Mac입니다.</li>
+<li>맥에서 <a href="https://mrbyun.dev/macbogi/">맥보기 도우미</a>를 받아 응용 프로그램 폴더로 옮기고 엽니다.</li>
+<li>맥의 시스템 설정, 일반, 공유에서 화면 공유를 켭니다.</li>
+<li>도우미 메뉴에서 코드 복사를 누르고, 아이폰 맥보기의 컴퓨터 추가에 붙여 넣습니다.</li>
+</ol>
+<p>공유기 설정은 건드리지 않아도 됩니다. 와이파이와 LTE 모두에서 접속됩니다.</p>
+<a class="btn" href="https://apps.apple.com/kr/app/symm-for-mac/id6844851332">앱스토어에서 맥보기 받기</a>
+<p class="mute">1주 무료 체험 뒤 맥 1대 연 9,900원, 여러 대 연 19,900원이고 평생 이용권도 있습니다. 최신 가격과 체험 조건은 앱스토어에 표시됩니다. 연 구독은 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신됩니다. 아이폰 iOS 17 이상, 맥 macOS 14 이상이 필요합니다.</p>
+
+<h2>접속이 안 될 때 확인할 것</h2>
+<h3>맥이 꺼져 있지 않은가요</h3>
+<p>완전히 꺼진 맥북은 밖에서 켤 수 없습니다. 외출 전에 전원을 연결하고, 도우미의 ‘맥이 잠들지 않게 하기’를 켜 두세요.</p>
+<h3>맥을 재시작했나요</h3>
+<p>재시작한 뒤에는 맥 앞에서 한 번 로그인해야 다시 접속됩니다.</p>
+<h3>화면 공유가 켜져 있나요</h3>
+<p>도우미 메뉴의 ‘맥 화면 공유’ 옆이 초록색인지 봅니다.</p>
+
+<h2>쓰기 전에 꼭 알아 두세요</h2>
+<ul>
+<li>원격 접속은 맥 전체를 여는 일입니다. 연결 코드는 다른 사람에게 보내지 마세요.</li>
+<li>아이폰에는 잠금 암호와 Face ID를 설정하세요.</li>
+<li>아이폰을 잃어버렸다면 도우미에서 새 코드를 만들고 맥 암호를 바꾸세요.</li>
+<li>회사 맥이라면 원격 접속이 허용되는지 먼저 확인하세요.</li>
+</ul>
+<p><a href="https://mrbyun.dev/macbogi/#risk">위험과 주의할 점 전체 보기</a></p>
+
+<footer class="mute">
+<p><a href="https://mrbyun.dev/macbogi/privacy.html">개인정보 처리방침</a><a href="https://mrbyun.dev/macbogi/terms.html">이용약관</a><a href="https://mrbyun.dev/macbogi/support.html">문의</a></p>
+<p>2026년 12월 23일 작성. Mr.Byun</p>
+</footer>
+</div></body></html>
