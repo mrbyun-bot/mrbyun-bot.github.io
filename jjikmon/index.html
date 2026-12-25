@@ -8,9 +8,8 @@
 <meta property="og:url" content="https://mrbyun-bot.github.io/jjikmon/">
 <link rel="icon" href="icon.webp">
 <script>
-/* 휴대폰 종류를 보고 스토어로 보낸다. 안드로이드가 출시되면 PLAY 에 플레이스토어 주소만 넣으면 된다.
-   (https://play.google.com/store/apps/details?id=com.mrbyun.monstuff) */
-var IOS='https://apps.apple.com/kr/app/id6845977043',PLAY='';
+/* 휴대폰 종류를 보고 스토어로 보낸다 */
+var IOS='https://apps.apple.com/kr/app/id6845977043',PLAY='https://play.google.com/store/apps/details?id=com.mrbyun.monstuff';
 var ua=navigator.userAgent,isA=/Android/i.test(ua),isI=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 if(isI)location.replace(IOS);else if(isA&&PLAY)location.replace(PLAY);
 </script>
